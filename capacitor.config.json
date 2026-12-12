@@ -1,0 +1,9 @@
+{
+  "appId": "com.haram1853.grafik",
+  "appName": "Grafik",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": false
+  }
+}
